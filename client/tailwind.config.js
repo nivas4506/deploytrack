@@ -1,0 +1,1 @@
+export default { content: ['./index.html','./src/**/*.{js,jsx}'], safelist: ['status-pending','status-in_progress','status-successful','status-failed','development','staging','production'], theme: { extend: { colors: { canvas:'#10151c', panel:'#171e28', line:'#293442', muted:'#96a5b8', accent:'#a6e3af' } } }, plugins: [] };
